@@ -1,0 +1,47 @@
+name: task_master_app
+description: "A comprehensive Flutter desktop app demonstrating all major Flutter concepts"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+# Dependencies: External packages your app needs
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # State Management: Provider pattern for managing app state
+  provider: ^6.1.1
+  
+  # Local Storage: For persisting data locally
+  shared_preferences: ^2.2.2
+  
+  # JSON Serialization: Converting objects to/from JSON
+  json_annotation: ^4.8.1
+  
+  # Icons: Additional icon sets
+  cupertino_icons: ^1.0.2
+  
+  # HTTP Requests: For API calls (demonstration)
+  http: ^1.1.0
+  
+  # Animations: Advanced animation library
+  flutter_animate: ^4.3.0
+  
+  # File Picker: For file operations
+  file_picker: ^6.1.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  
+  # Code Generation: For JSON serialization
+  build_runner: ^2.4.7
+  json_serializable: ^6.7.1
+  
+  # Linting: Code quality rules
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
